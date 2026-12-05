@@ -6,7 +6,18 @@ import Reveal from "../reveal";
 export default function HeroSection() {
   return (
     <section className="hero" aria-labelledby="hero-title">
-        <Image src="/images/hero-wedding.jpg" alt="A beautifully styled Rama Decor wedding reception" fill priority sizes="(max-width: 700px) 100vw, 90vw" className="hero-image" />
+        <video
+          className="hero-image"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/images/gallery/marry-me.jpg"
+          aria-hidden="true"
+        >
+          <source src="/video/marry-me.mp4" type="video/mp4" />
+        </video>
         <div className="hero-shade" />
         <div className="hero-content">
           <Reveal><h1 id="hero-title">Shine In Every <br />Detail</h1></Reveal>

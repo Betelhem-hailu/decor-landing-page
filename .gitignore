@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+/.cache/image-manifest.json
 
 # debug
 npm-debug.log*
